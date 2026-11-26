@@ -1,0 +1,14 @@
+# Add these to ~/.codex/config.toml (install.sh does it for you).
+# Replace /Users/you with your home folder.
+
+[features]
+tui_extensions_statusline = true
+
+[tui]
+status_line_provider = { server = "codex-statusline", tool = "statusline" }
+status_line = ["model-with-reasoning", "context-used", "weekly-limit", "run-state", "approval-mode", "codex-version"]
+status_line_use_colors = false
+
+[mcp_servers.codex-statusline]
+command = "/usr/bin/python3"
+args = ["-u", "/Users/you/.codex/statusline/statusline.py"]
