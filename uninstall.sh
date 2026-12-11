@@ -67,4 +67,4 @@ for t in $TOOLS; do
     ;;
   esac
 done
-echo "Done. Restart Codex and agy to drop the status line."
+echo "Done. Restart Claude Code, Codex and agy if they are running."

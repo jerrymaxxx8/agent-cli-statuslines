@@ -94,4 +94,4 @@ for t in $TOOLS; do
     ;;
   esac
 done
-echo "Done. Restart Codex and agy to pick up the change; Claude Code reloads it by itself."
+echo "Done. Restart Claude Code, Codex and agy if they are running."
